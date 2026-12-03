@@ -1,0 +1,6 @@
+{
+  "name": "Taj Furniture",
+  "description": "Handcrafted solid wood furniture, custom wardrobes, and bespoke kitchen cabinetry by Taj Furniture in Corlim, Goa.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
